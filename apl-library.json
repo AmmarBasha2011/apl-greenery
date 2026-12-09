@@ -1,20 +1,20 @@
 {
-  "name": "greenery",
-  "package": "greenery",
-  "version": "1.0.0",
-  "title": "مكتبة greenery — مكتبة greenery للغة APL للغة APL",
-  "description": "مكتبة greenery للغة APL. كلمات عربية للغة APL تلف حزمة greenery.",
-  "entry": "greenery_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "greenery"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "greenery"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-greenery"
+ "name": "greenery",
+ "package": "greenery",
+ "version": "1.0.0",
+ "title": "مكتبة greenery للغة APL",
+ "description": "مكتبة greenery للغة APL. كلمات عربية للغة APL تلف حزمة greenery.",
+ "entry": "greenery_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "greenery"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "greenery"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-greenery"
 }
