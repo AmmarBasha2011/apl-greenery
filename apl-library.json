@@ -3,7 +3,7 @@
  "package": "greenery",
  "version": "1.0.0",
  "title": "مكتبة greenery للغة APL",
- "description": "مكتبة greenery للغة APL. كلمات عربية للغة APL تلف حزمة greenery.",
+ "description": "معالجة التعبيرات النمطية برمجيًا بأسماء عربية: بناء الأنماط وتركيبها واختبارها.",
  "entry": "greenery_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
